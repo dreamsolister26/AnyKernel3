@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=May the melody reach you...
+kernel.string=I’m glad I met you.
 do.devicecheck=1
 do.modules=0
 do.systemless=1
