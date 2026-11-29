@@ -1,8 +1,6 @@
-"I wish I had never met you."
 ===================================
 Linux Version    : v4.19.325-cip137
-Author           : Katou Megumi
-KernelSU Version : v3.3.1
+Author           : Makinohara Shoko
 ===================================
-- Compile with AOSP Clang 23.0.1
+- Compile with AOSP Clang 24.0.1
 - Build with Thin LTO
