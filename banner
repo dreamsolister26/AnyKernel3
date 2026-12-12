@@ -1,7 +1,8 @@
-===================================
-Linux Version    : v4.19.325-cip137
-Author           : Makinohara Shoko
-KernelSU Version : v3.3.1
-===================================
-- Compile with AOSP Clang 24.0.1
+"I wish I had never met you."
+=================================
+Linux Version  : v4.19.325-cip137
+Author         : Makinohara Shoko
+BakaSU Version : v4.2.0
+=================================
+- Compile with AOSP Clang 23.0.1
 - Build with Thin LTO
